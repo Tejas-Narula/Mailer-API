@@ -1,6 +1,6 @@
-# ACM Email API
+#Email API
 
-A lightweight FastAPI-based email service for ACM projects. The API accepts Brevo-compatible JSON payloads and sends emails through SMTP, making it easy to replace third-party email providers without changing existing application logic.
+A lightweight FastAPI-based email service for projects. The API accepts Brevo-compatible JSON payloads and sends emails through SMTP, making it easy to replace third-party email providers without changing existing application logic.
 
 ---
 
@@ -104,7 +104,7 @@ POST /send-email
 ```json
 {
   "sender": {
-    "name": "ACM Student Chapter, MUJ",
+    "name": "  Student Chapter, MUJ",
     "email": "sender@example.com"
   },
   "to": [
@@ -113,7 +113,7 @@ POST /send-email
       "name": "Recipient Name"
     }
   ],
-  "subject": "Your ACM Certificate - Workshop Name",
+  "subject": "Your   Certificate - Workshop Name",
   "htmlContent": "<p>Hi Recipient Name,</p><p>Your certificate is attached.</p>",
   "attachment": [
     {
@@ -144,10 +144,10 @@ POST /send-bulk-email
 ```json
 {
   "sender": {
-    "name": "ACM Student Chapter, MUJ",
+    "name": "  Student Chapter, MUJ",
     "email": "sender@example.com"
   },
-  "subject": "Your ACM Certificate - Workshop Name",
+  "subject": "Your   Certificate - Workshop Name",
   "htmlContent": "<p>Hi,</p><p>Your certificate is attached.</p>",
   "attachment": [
     {
@@ -167,7 +167,7 @@ POST /send-bulk-email
         "email": "recipient2@example.com",
         "name": "Recipient Two"
       },
-      "subject": "Your Personalized ACM Certificate"
+      "subject": "Your Personalized   Certificate"
     }
   ]
 }
